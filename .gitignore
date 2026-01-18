@@ -1,0 +1,5 @@
+*.log
+*.tmp
+*.crt
+*.key
+node_modules/
